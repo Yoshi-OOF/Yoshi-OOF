@@ -14,9 +14,9 @@
 
 ## `01` &nbsp; Hey, I'm Yoshi 👋
 
-Mostly **C++ / Rust**, with a questionable amount of time spent on **SDKs, game internals and modding**.<br />
+Mostly **C++ / Rust**.<br />
 I build stuff, break stuff, and occasionally understand why.<br />
-<strong>Rust or nothing.</strong>
+<strong>Master’s Degree in Computer Science Specialisation in Computer Security, Cybersecurity and Cyber Threats.</strong>
 
 <a name="yoshi-languages"></a>
 
